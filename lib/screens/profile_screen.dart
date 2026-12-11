@@ -181,7 +181,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
     ); // DefaultTabController
   }
 
-    Widget _posts() {
+  Widget _posts() {
     return Column(
       children: [
         PostCard(
@@ -212,7 +212,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
     ); // Column
   }
 
-    Widget _about() {
+  Widget _about() {
     return Column(
       children: [
         CustomInfo(
@@ -237,7 +237,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
     ); // Column
   }
 
-    Widget _photos() {
+  Widget _photos() {
     return GridView.count(
       primary: false,
       padding: const EdgeInsets.all(20),
@@ -245,15 +245,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
       mainAxisSpacing: 10,
       crossAxisCount: 2,
       children: <Widget>[
-        Image.network(
-          'https://picsum.photos/seed/photo1/200/300',
-          fit: BoxFit.cover,
-        ), // Image.network
+        Image.network('cat_mo.jpg', fit: BoxFit.cover), // Image.network
         Container(
           padding: const EdgeInsets.all(8),
           color: Colors.teal[100],
           child: Image.network(
-            'https://picsum.photos/seed/photo2/200/300',
+            'cat_mo.jpg',
             fit: BoxFit.cover,
           ), // Image.network
         ), // Container
@@ -261,7 +258,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
           padding: const EdgeInsets.all(8),
           color: Colors.teal[200],
           child: Image.network(
-            'https://picsum.photos/seed/photo3/200/300',
+            'cat_mo.jpg',
             fit: BoxFit.cover,
           ), // Image.network
         ), // Container
@@ -269,7 +266,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
           padding: const EdgeInsets.all(8),
           color: Colors.teal[300],
           child: Image.network(
-            'https://picsum.photos/seed/photo4/200/300',
+            'cat_mo.jpg',
             fit: BoxFit.cover,
           ), // Image.network
         ), // Container
